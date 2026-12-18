@@ -1,0 +1,13 @@
+name: Homes
+version: '${project.version}'
+main: br.homes.HomesPlugin
+api-version: '26.3'
+description: Sistema de homes com interface de dialogs
+commands:
+  homes:
+    description: Abre o menu de casas
+    aliases: [casas, casa, home]
+    permission: homes.use
+permissions:
+  homes.use:
+    default: true

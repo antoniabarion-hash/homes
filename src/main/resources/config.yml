@@ -1,0 +1,22 @@
+# Limite de homes. O jogador recebe o MAIOR limite entre os que ele se encaixa.
+# Um jogador "tem" um rank se:
+#   - tem a permissão  homes.tier.<rank>   (ex: homes.tier.vip)
+#   - OU tem a permissão  group.<rank>      (grupo do LuckPerms)
+#   - OU tem a scoreboard tag <rank>        (/tag <player> add VIP), sem diferenciar maiúscula/minúscula
+limits:
+  default: 3
+  tiers:
+    lite: 8
+    vip: 15
+    midia: 20
+
+messages:
+  locked-tooltip: "<gray>Faça upgrade do seu rank para desbloquear mais casas"
+  created: "<green>Casa <white><name></white> definida!"
+  deleted: "<red>Casa <white><name></white> excluída."
+  renamed: "<green>Casa renomeada para <white><name></white>."
+  teleported: "<green>Teleportado para <white><name></white>!"
+  world-missing: "<red>O mundo dessa casa não existe mais."
+
+# Quantos itens aparecem por página no seletor de ícones
+icon-page-size: 150
